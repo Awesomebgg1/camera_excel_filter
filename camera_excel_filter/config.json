@@ -1,0 +1,11 @@
+{
+  "filter": {
+    "logic": "and",
+    "conditions": [
+      {"field": "HIGHT", "op": "range", "value": [10, 11]},
+      {"field": "WHITE", "op": ">", "value": 300},
+      {"field": "TTL", "op": "range", "value": [6, 10]}
+    ]
+  }
+}
+
